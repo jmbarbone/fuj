@@ -1,4 +1,4 @@
-# fuj (development version)
+# fuj 0.3.1
 
 * fixes CRAN development failure [#115](https://github.com/jmbarbone/fuj/issues/115)
 * `list0()`/`lst()` are slightly more performent
