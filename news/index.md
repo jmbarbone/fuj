@@ -1,6 +1,8 @@
 # Changelog
 
-## fuj (development version)
+## fuj 0.3.1
+
+CRAN release: 2026-12-08
 
 - fixes CRAN development failure
   [\#115](https://github.com/jmbarbone/fuj/issues/115)

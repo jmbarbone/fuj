@@ -8,15 +8,15 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/jmbarbone/fuj/blob/v0.3.0.9002/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/jmbarbone/fuj/blob/v0.3.1/DESCRIPTION)
 
 Barbone J (2026). *fuj: Functions and Utilities for Jordan*. R package
-version 0.3.0.9002, <https://jmbarbone.github.io/fuj/>.
+version 0.3.1, <https://jmbarbone.github.io/fuj/>.
 
     @Manual{,
       title = {fuj: Functions and Utilities for Jordan},
       author = {Jordan Mark Barbone},
       year = {2026},
-      note = {R package version 0.3.0.9002},
+      note = {R package version 0.3.1},
       url = {https://jmbarbone.github.io/fuj/},
     }
